@@ -44,6 +44,10 @@
   margin-inline: auto;
 }
 
+.publications ol.bibliography li img[src$="/namrc-logo.png"] {
+  background-color: #fff;
+}
+
 @media (min-width: 768px) {
   .publications ol.bibliography > li > .row {
     grid-template-columns: 300px minmax(0, 1fr);
