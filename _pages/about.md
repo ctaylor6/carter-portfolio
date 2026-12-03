@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >-
-  <a href="mailto:cartertaylor2029@u.northwestern.edu">cartertaylor2029 [at] u [dot] northwestern [dot] edu</a>
+  cartertaylor2029 [at] u [dot] northwestern [dot] edu
 
 profile:
   align: right
